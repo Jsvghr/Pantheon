@@ -1,0 +1,18 @@
+{
+  "dashboard": "Dasbor",
+  "blog": "Blog",
+  "contact": "Kontak",
+  "tickets": "Tiket",
+  "announcements": "Pengumuman",
+  "welcome": "Selamat datang di Portal Admin Pantheon",
+  "messages": "Pesan",
+  "posts": "Posting",
+  "activeUsers": "Pengguna Aktif",
+  "slaCountdown": "Hitung Mundur SLA",
+  "submit": "Kirim",
+  "send": "Kirim",
+  "logout": "Keluar",
+  "errorLoading": "Gagal memuat data.",
+  "noPosts": "Belum ada posting blog.",
+  "by": "oleh"
+}

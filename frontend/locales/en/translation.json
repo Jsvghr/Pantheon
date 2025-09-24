@@ -1,0 +1,18 @@
+{
+  "dashboard": "Dashboard",
+  "blog": "Blog",
+  "contact": "Contact",
+  "tickets": "Tickets",
+  "announcements": "Announcements",
+  "welcome": "Welcome to Pantheon Admin Portal",
+  "messages": "Messages",
+  "posts": "Posts",
+  "activeUsers": "Active Users",
+  "slaCountdown": "SLA Countdown",
+  "submit": "Submit",
+  "send": "Send",
+  "logout": "Logout",
+  "errorLoading": "Error loading data.",
+  "noPosts": "No blog posts found.",
+  "by": "by"
+}

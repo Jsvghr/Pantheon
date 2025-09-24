@@ -1,0 +1,94 @@
+openapi: 3.0.0
+info:
+  title: Pantheon Admin API
+  version: 1.0.0
+  description: API documentation for Pantheon Admin Portal
+servers:
+  - url: http://localhost:5000/api
+paths:
+  /blog:
+    get:
+      summary: Get all blog posts
+      parameters:
+        - in: query
+          name: status
+          schema:
+            type: string
+          description: Filter by status (published/draft)
+        - in: query
+          name: locale
+          schema:
+            type: string
+          description: Filter by locale
+      responses:
+        '200':
+          description: List of blog posts
+    post:
+      summary: Create a new blog post
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                title:
+                  type: string
+                content:
+                  type: string
+                status:
+                  type: string
+                locale:
+                  type: string
+      responses:
+        '201':
+          description: Blog post created
+  /blog/{id}:
+    get:
+      summary: Get a blog post by ID
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Blog post
+    put:
+      summary: Update a blog post
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                title:
+                  type: string
+                content:
+                  type: string
+                status:
+                  type: string
+                locale:
+                  type: string
+      responses:
+        '200':
+          description: Blog post updated
+    delete:
+      summary: Delete a blog post
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Blog post deleted
